@@ -1,16 +1,19 @@
-## Hi there 👋
+[![Savvy7 · Software and graphics](https://raw.githubusercontent.com/Athidathan/Athidathan/main/savvy7.svg)](https://athidathan-portfolio.vercel.app/)
 
-<!--
-**Savvy7/Savvy7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Athidathan**. I like taking something I use every day, like a shell or an image filter, and building a small version to see how it works.
 
-Here are some ideas to get you started:
+[Portfolio](https://athidathan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/athidathank/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [WhiteBox](https://athidathan-portfolio.vercel.app/whitebox/)
+
+I wanted to zoom in on one step of a diffusion model without losing the rest of the diagram. WhiteBox lets you open a node as a graph of its own.
+
+Try **image-to-image diffusion**, expand the **VAE encoder**, then follow the breadcrumbs back. The demo runs in your browser with six built-in examples.
+
+[Open the demo](https://athidathan-portfolio.vercel.app/whitebox/) · [Earlier React Flow prototype](https://github.com/Savvy7/whiteBox_kimi)
+
+### Smaller builds
+
+- **[A shell in C++](https://github.com/Savvy7/learning_shell/blob/master/src/main.cpp)** — Follow a command from the prompt through a `PATH` lookup or a `fork` and `execvp` call.
+- **[One flower, two filters](https://github.com/Savvy7/events)** — I used Python to give the same photograph film scratches in one version and glowing edges in the other.
+- **[GameTracker](https://github.com/Savvy7/GameTracker)** — A TypeScript game library that pairs IGDB metadata with play status, ratings and reviews.
